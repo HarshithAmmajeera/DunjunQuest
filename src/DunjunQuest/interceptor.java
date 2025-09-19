@@ -1,7 +1,5 @@
 package DunjunQuest;
 
-
-
 public class interceptor {
 
 	public static void main(String[] args) {
@@ -26,7 +24,7 @@ public class interceptor {
 	}
 	public static int critDamage(int hp,int dmg) {
 		int crit =dmg*2;
-		System.out .println("Critical hit! Took "+crit+" damage!");
+		System.out .println ("Critical hit! Took "+crit+" damage!");
 		hp-=crit;
 		return Math.max(hp,0);
 	}
@@ -38,16 +36,16 @@ public class interceptor {
 	public static void bar(int hp)
 	{
 		int bars= hp/10;
-		System.out.println("HP:[ ");
-		for(int i=0;i<bars;i++)
+		System.out.print("HP:[ ");
+		for(int i=0 ; i<bars;  i++)
 		{
-			System.out.println("\n|");
+			System.out.print("|");
 		}
-		for(int j=bars;j<10;j++)
+		for(int j = bars; j < 10 ; j++)
 		{
-		  System.out.println("\n ");	
+		  System.out.print(" ");	
 		}
-		System.out.println("]%100");
+		System.out.print("]%100\n");
 	}
 
 }
